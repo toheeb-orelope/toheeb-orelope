@@ -42,7 +42,7 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 ## 🎓 Education
 
 **University of Northampton (UON)** — Northampton, UK  
-**Bachelor of Science in Computer Science (2022–2026)**  
+**Bachelor of Science in Computer**  
 **Expected Grade:** First Class  
 
 **Relevant Modules**  
@@ -112,7 +112,7 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 
 ## 💼 Work Experience
 
-### **Cloud Security Analyst Consultant — Amdari**
+### **Cloud Security Analyst — Amdari**
 *Nov 2025 — Sep 2026*
 
 - Delivered cloud security engineering across AWS and Azure: IAM design, SIEM/SOAR, IaC governance, and security automation.
@@ -157,7 +157,6 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 - Supporting ongoing cyber defense initiatives  
 
 ### **AI Society, University of Northampton**  
-*Sep 2023 – Jul 2026*  
 - Co-led AI-focused workshops and discussions  
 - Managed a Discord community sharing AI opportunities  
 - Encouraged student participation in tech initiatives  
