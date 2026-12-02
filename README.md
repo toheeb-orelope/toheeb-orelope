@@ -115,30 +115,81 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 ### **Cloud Security Analyst — Amdari**
 *Nov 2025 — Sep 2026*
 
-- Delivered cloud security engineering across AWS and Azure: IAM design, SIEM/SOAR, IaC governance, and security automation.
-- Designed Microsoft Entra ID / Azure RBAC models enforcing least privilege, cutting admin onboarding to under 5 minutes and reducing permission creep.
-- Built a Microsoft Sentinel proof of concept centralising Azure Activity, Defender for Cloud, and Entra ID telemetry; developed KQL detections for privilege escalation and suspicious sign-ins.
-- Deployed Terraform-managed AWS/Azure infrastructure with OIDC-based CI/CD, S3 remote state, DynamoDB locking, KMS encryption, and production approval gates.
-- Secured Kubernetes environments via workload hardening, OPA Gatekeeper policies, Falco runtime detection, HashiCorp Vault secrets injection, and Cosign image signing.
+- Developed SIEM indicators and dashboards to track trends across security incidents and events.
+- Responded to security incidents in line with information security policies and industry best practices.
+- Verified that technical security improvements remained effective and were maintained through configuration management.
+- Ensured that the Protective Monitoring Team's tools worked reliably and supported its operational processes.
+- Monitored security publications and threat intelligence feeds for emerging network threats, attack methods, and trends.
+- Assessed the potential impact of new threats and exploits and communicated risks to the relevant business units.
+- Delivered cloud security engineering across AWS and Azure, covering IAM design, SIEM/SOAR, infrastructure as code governance, and security automation.
+- Designed Microsoft Entra ID and Azure RBAC models that enforced least privilege, cut admin onboarding to under five minutes, and reduced permission creep.
+- Built a Microsoft Sentinel proof of concept that centralised Azure Activity, Defender for Cloud, and Entra ID telemetry. Developed KQL detections for privilege escalation and suspicious sign-ins.
+- Deployed Terraform-managed AWS and Azure infrastructure with OIDC-based CI/CD, S3 remote state, DynamoDB locking, KMS encryption, and production approval gates.
+- Secured Kubernetes workloads through hardening, OPA Gatekeeper policies, Falco runtime detection, HashiCorp Vault secrets injection, and Cosign image signing.
 
 ---
 
 ### **Cyber Threat Intelligence (CTI) Analyst Intern — CSFI**  
 *May 2025 – Aug 2025*
 
-- Delivered actionable intelligence reports using MITRE ATT&CK, D3FEND, and the Cyber Kill Chain to strengthen organisational defence strategies.
-- Analysed 50+ phishing domains, mapped adversary TTPs, and enriched threat feeds through malware sandbox analysis.
-- Conducted OSINT-based threat hunting to identify IOCs and emerging threat trends; collaborated on RFIs and presented findings to stakeholders.
-- Awarded the **Daria-Romana Pop Award** for Best Intern, recognising standout cohort impact.
+- Analysed emerging threats using MITRE ATT&CK, MITRE D3FEND, the Cyber Kill Chain, and the Diamond Model to inform defensive strategies.
+- Provided intelligence on emerging malware and attack techniques.
+- Performed physical and digital vulnerability assessments and supported the responsible teams with remediation.
+- Provided security guidance to teams working on new and existing projects.
+- Delivered user security training and worked with the training team to create materials.
+- Worked on IT security projects to maintain, select, or replace security tools.
+- Analysed phishing domains, mapped adversary tactics, techniques, and procedures (TTPs), and enriched threat feeds with findings from malware sandbox analysis.
+- Conducted OSINT-based threat hunting to identify indicators of compromise and emerging trends. Collaborated on requests for information and presented findings to stakeholders.
+- Helped coordinate cyber threat intelligence tasks and mentored interns.
+- Supported project planning and reviewed threat analysis reports.
 
 ---
 
-### **Mail Sorter — Royal Mail / Angard Staffing**  
-*Sep 2023 – Present*  
-- Recorded and analysed workflow metrics  
-- Improved operational efficiency through data insights  
-- Collaborated in a fast-paced logistics environment  
+### **Cyber Security Analyst - Royal Mail**  
+*Aug 2022 - Jun 2025*  
 
+- Developed SIEM indicators and dashboards to track trends across security incidents and events.
+- Responded to computer security incidents in line with information security policies and industry best practices.
+- Ensured technical security improvements remained effective and were maintained through configuration management.
+- Ensured the technology used by the Protective Monitoring Team complemented operational processes and functioned reliably.
+- Regularly monitored security publications and threat intelligence feeds to stay up to date on network threats, attack methods, and trends.
+- Assessed the potential impact of new threats and exploits and communicated risks to the relevant business units.
+- Monitored the organisation's network for anomalous or malicious activity using analytical methods and SIEM tools in a fast-paced operational environment.
+- Provided out-of-hours, on-call support for SIEM and other high-profile security incidents when required.
+- Communicated clearly and effectively with the team and management.
+
+---
+
+---
+
+### **IT Technician - Creekside**  
+*Dec 2020 - Jul 2022* 
+
+- Provided one-to-one, remote, and VIP support in Windows 7 and Windows 10 environments, following company procedures and maintaining a focus on customer service.
+- Led the laptop rollout from Windows 7 to Windows 10 and the upgrade and migration of virtual desktop infrastructure (VDI).
+- Imaged and provisioned laptops for new starters, enrolled mobile devices in Microsoft Intune, and installed and configured multifunction Follow Me printers.
+- Created Active Directory accounts and security groups, provisioned hardware, and disabled network access for departing users.
+- Administered Windows Server 2012 and 2016, covering Active Directory, DNS, DHCP, file storage, NTFS permissions, application installation, and server backup and restore.
+- Designed, configured, and implemented Office 365, Exchange, SharePoint, and Skype for Business Online solutions. Administered SharePoint and maintained its knowledge base.
+- Implemented and managed Azure AD, AD FS, single sign-on (SSO), and Azure AD Connect for Office 365 deployments.
+- Installed, updated, and troubleshot McAfee antivirus on company desktops and laptops.
+- Administered and troubleshot TCP/IP, DNS, and DHCP, resolving issues at user workstations, in server rooms, and at patch panels.
+- Worked with third-party vendors to report faults and arrange engineer callouts.
+
+---
+
+---
+
+### **Computer Engineer - Stevotech Venture**  
+*Jun 2018 - Oct 2020*
+
+- Visited customers to resolve slow computer performance, install software, troubleshoot hardware, remove malware, and fix email and internet issues.
+- Evaluated hardware and software needs and advised customers on purchases.
+- Provided one-to-one training on Microsoft operating systems and applications, tailored to each customer's needs.
+- Diagnosed and resolved reported incidents affecting desktops, laptops, and networks. Deployed and administered Windows 7.
+- Helped monitor servers, networks, phone systems, wireless infrastructure, and other appliances.
+- Worked on a help desk supporting more than 2,000 users, documenting tickets and resolutions and maintaining equipment inventories.
+- Provided remote first-line and Tier 2 support as a Remote Server Support Engineer, troubleshooting Windows applications, network connectivity, user accounts, network printing, and hardware and software faults.
 ---
 
 ## 🌟 Awards & Honors
@@ -149,12 +200,6 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 ---
 
 ## 🤝 Volunteering
-
-### **Cyber Security Forum Initiative (CSFI) — Assistant Team Lead**  
-*Sep 2025 – Feb 2026*  
-- Coordinating CTI tasks, mentoring interns  
-- Reviewing threat analysis deliverables  
-- Supporting ongoing cyber defense initiatives  
 
 ### **AI Society, University of Northampton**  
 - Co-led AI-focused workshops and discussions  
