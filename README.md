@@ -145,6 +145,7 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 
 ---
 
+<!--
 ### **Cyber Security Analyst - Royal Mail**  
 *Aug 2022 - Jun 2025*  
 
@@ -159,6 +160,7 @@ Cloud Security Engineer, Detection Engineer, or SOC/SIEM-SOAR roles. Full projec
 - Communicated clearly and effectively with the team and management.
 
 ---
+-->
 
 ---
 
